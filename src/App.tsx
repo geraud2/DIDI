@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { useEffect } from 'react';
 import BottomNav from './components/BottomNav';
 import Home from './pages/Home';
@@ -26,7 +26,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter>
+    <Router>
       <div className="min-h-screen">
         <Routes>
           {/* Page de démarrage */}
@@ -36,7 +36,7 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           
-          {/* Pages principales - HOME doit être sur /home */}
+          {/* Pages principales */}
           <Route path="/home" element={<Home />} />
           <Route path="/chat" element={<Chat />} />
           <Route path="/chat/:id" element={<ChatRoom />} />
@@ -50,7 +50,7 @@ function App() {
           <Route path="/section/:category" element={<Section />} />
           
           {/* Redirection par défaut vers home si route inconnue */}
-          <Route path="*" element={<Home />} />
+          <Route path="*" element={<Navigate to="/home" replace />} />
         </Routes>
         
         {/* BottomNav visible seulement sur les pages principales */}
@@ -61,7 +61,7 @@ function App() {
           <Route path="*" element={<BottomNav />} />
         </Routes>
       </div>
-    </BrowserRouter>
+    </Router>
   );
 }
 
