@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "Àwùjọ Àgbáyé",
+    "welcome": "Káàbọ̀"
+  },
+  "nav": {
+    "home": "Ilé",
+    "chat": "Ìránṣẹ́",
+    "community": "Àwùjọ",
+    "education": "Ẹ̀kọ́",
+    "more": "Síi",
+    "settings": "Ètò"
+  },
+  "home": {
+    "createPost": "Dá ìròyìn",
+    "whatsOnMind": "Kí ló wà lọ́kàn rẹ?",
+    "post": "Fìránṣẹ́",
+    "cancel": "Dá dúró"
+  },
+  "chat": {
+    "title": "Ìránṣẹ́",
+    "typeMessage": "Kọ ìránṣẹ́ rẹ...",
+    "noChats": "Kò sí ìránṣẹ́",
+    "send": "Ránṣẹ́"
+  },
+  "jobs": {
+    "title": "Iṣẹ́",
+    "addActivity": "Ṣàfikún iṣẹ́",
+    "experience": "Ìrírí",
+    "contact": "Kànsí"
+  },
+  "education": {
+    "title": "Ẹ̀kọ́",
+    "addResource": "Ṣàfikún ohun ẹ̀kọ́",
+    "category": "Orí",
+    "author": "Olùkọ́"
+  },
+  "deals": {
+    "title": "Ọjà Rere",
+    "category": "Orí"
+  },
+  "share": {
+    "title": "Pín Àwùjọ"
+  },
+  "profile": {
+    "title": "Profáìlì",
+    "edit": "Ṣàtúnṣe",
+    "posts": "Ìròyìn",
+    "followers": "Olùtẹ̀lé",
+    "following": "Ńtẹ̀lé",
+    "bio": "Nípa Mi",
+    "joined": "Darapọ̀"
+  },
+  "settings": {
+    "title": "Ètò",
+    "language": "Èdè",
+    "theme": "Àwọ̀",
+    "light": "Ìmọ́lẹ̀",
+    "dark": "Òkùnkùn",
+    "help": "Ìrànlọ́wọ́",
+    "contact": "Kànsí",
+    "about": "Nípa Wa"
+  },
+  "sections": {
+    "health": "Ìlera",
+    "music": "Orin",
+    "cooking": "Sísè Oúnjẹ",
+    "fashion": "Aṣọ",
+    "history": "Ìtàn",
+    "tourism": "Ìrìnàjò",
+    "quotes": "Ọ̀rọ̀",
+    "help": "Ìrànlọ́wọ́",
+    "children": "Ọmọdé",
+    "religion": "Ẹ̀sìn",
+    "tech": "Ẹ̀rọ",
+    "news": "Ìròyìn",
+    "sports": "Eré Ìdárayá"
+  },
+  "common": {
+    "likes": "Fẹ́ràn",
+    "comments": "Àsọyé",
+    "share": "Pín",
+    "save": "Tọ́jú",
+    "search": "Wá"
+  }
+}

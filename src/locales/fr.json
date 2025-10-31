@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "Communauté Internationale",
+    "welcome": "Bienvenue"
+  },
+  "nav": {
+    "home": "Accueil",
+    "chat": "Messages",
+    "community": "Communauté",
+    "education": "Éducation",
+    "more": "Plus",
+    "settings": "Paramètres"
+  },
+  "home": {
+    "createPost": "Créer une publication",
+    "whatsOnMind": "Quoi de neuf ?",
+    "post": "Publier",
+    "cancel": "Annuler"
+  },
+  "chat": {
+    "title": "Messages",
+    "typeMessage": "Écrivez votre message...",
+    "noChats": "Aucun message",
+    "send": "Envoyer"
+  },
+  "jobs": {
+    "title": "Emploi & Activités",
+    "addActivity": "Publier mon activité",
+    "experience": "Expérience",
+    "contact": "Contact"
+  },
+  "education": {
+    "title": "Éducation",
+    "addResource": "Ajouter une ressource",
+    "category": "Catégorie",
+    "author": "Auteur"
+  },
+  "deals": {
+    "title": "Bons Plans",
+    "category": "Catégorie"
+  },
+  "share": {
+    "title": "Partage Communautaire"
+  },
+  "profile": {
+    "title": "Profil",
+    "edit": "Modifier le profil",
+    "posts": "Publications",
+    "followers": "Abonnés",
+    "following": "Abonnements",
+    "bio": "Bio",
+    "joined": "Membre depuis"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "theme": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "help": "Aide",
+    "contact": "Contact",
+    "about": "À propos"
+  },
+  "sections": {
+    "health": "Santé",
+    "music": "Musique",
+    "cooking": "Cuisine",
+    "fashion": "Mode",
+    "history": "Histoire",
+    "tourism": "Tourisme",
+    "quotes": "Citations",
+    "help": "Entraide",
+    "children": "Enfants",
+    "religion": "Religion",
+    "tech": "Technologie",
+    "news": "Actualités",
+    "sports": "Sport"
+  },
+  "common": {
+    "likes": "J'aime",
+    "comments": "Commentaires",
+    "share": "Partager",
+    "save": "Enregistrer",
+    "search": "Rechercher"
+  }
+}

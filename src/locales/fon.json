@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "Gbɛtɔ́ Kpodo",
+    "welcome": "Wá dó"
+  },
+  "nav": {
+    "home": "Ahwàn",
+    "chat": "Klɔ́n",
+    "community": "Gbɛtɔ́",
+    "education": "Wémaxɔ",
+    "more": "Dótó",
+    "settings": "Bló"
+  },
+  "home": {
+    "createPost": "Wlán nǔ dé",
+    "whatsOnMind": "Étɛ́ è ɖó mɛ̀?",
+    "post": "Wlán",
+    "cancel": "Blɔ́"
+  },
+  "chat": {
+    "title": "Klɔ́n",
+    "typeMessage": "Wlán klɔ́n tɔn...",
+    "noChats": "Klɔ́n ɔ́ ɖó",
+    "send": "Lɛ́"
+  },
+  "jobs": {
+    "title": "Azɔ̌",
+    "addActivity": "Wlán azɔ̌",
+    "experience": "Xwedó",
+    "contact": "Kpɔ́n"
+  },
+  "education": {
+    "title": "Wémaxɔ",
+    "addResource": "Ɖó nǔ dé",
+    "category": "Akpá",
+    "author": "Wlántɔ́"
+  },
+  "deals": {
+    "title": "Nǔ Nyanya",
+    "category": "Akpá"
+  },
+  "share": {
+    "title": "Ma Nǔ"
+  },
+  "profile": {
+    "title": "Mɛ",
+    "edit": "Trɔ́",
+    "posts": "Wlán",
+    "followers": "Tɔ́lɛ",
+    "following": "Tɔ́",
+    "bio": "Nǔ",
+    "joined": "Wá"
+  },
+  "settings": {
+    "title": "Bló",
+    "language": "Gbè",
+    "theme": "Wɛma",
+    "light": "Kɛ́kɛ́",
+    "dark": "Bíbí",
+    "help": "Alɔ",
+    "contact": "Kpɔ́n",
+    "about": "Étɛ́"
+  },
+  "sections": {
+    "health": "Gbɛ̀zán",
+    "music": "Hɔ̀n",
+    "cooking": "Nǔɖu",
+    "fashion": "Awú",
+    "history": "Xótàn",
+    "tourism": "Yì",
+    "quotes": "Gbè",
+    "help": "Alɔ",
+    "children": "Vi",
+    "religion": "Vódún",
+    "tech": "Nǔ tɔn",
+    "news": "Nyɔ́",
+    "sports": "Ahwan"
+  },
+  "common": {
+    "likes": "Nyɔ́",
+    "comments": "Gbè",
+    "share": "Ma",
+    "save": "Jlá",
+    "search": "Dí"
+  }
+}

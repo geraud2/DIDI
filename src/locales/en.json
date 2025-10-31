@@ -1,0 +1,86 @@
+{
+  "app": {
+    "title": "International Community",
+    "welcome": "Welcome"
+  },
+  "nav": {
+    "home": "Home",
+    "chat": "Messages",
+    "community": "Community",
+    "education": "Education",
+    "more": "More",
+    "settings": "Settings"
+  },
+  "home": {
+    "createPost": "Create a post",
+    "whatsOnMind": "What's on your mind?",
+    "post": "Post",
+    "cancel": "Cancel"
+  },
+  "chat": {
+    "title": "Messages",
+    "typeMessage": "Type your message...",
+    "noChats": "No messages",
+    "send": "Send"
+  },
+  "jobs": {
+    "title": "Jobs & Activities",
+    "addActivity": "Post my activity",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "education": {
+    "title": "Education",
+    "addResource": "Add a resource",
+    "category": "Category",
+    "author": "Author"
+  },
+  "deals": {
+    "title": "Good Deals",
+    "category": "Category"
+  },
+  "share": {
+    "title": "Community Sharing"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit profile",
+    "posts": "Posts",
+    "followers": "Followers",
+    "following": "Following",
+    "bio": "Bio",
+    "joined": "Joined"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "help": "Help",
+    "contact": "Contact",
+    "about": "About"
+  },
+  "sections": {
+    "health": "Health",
+    "music": "Music",
+    "cooking": "Cooking",
+    "fashion": "Fashion",
+    "history": "History",
+    "tourism": "Tourism",
+    "quotes": "Quotes",
+    "help": "Help",
+    "children": "Children",
+    "religion": "Religion",
+    "tech": "Technology",
+    "news": "News",
+    "sports": "Sports"
+  },
+  "common": {
+    "likes": "Likes",
+    "comments": "Comments",
+    "share": "Share",
+    "save": "Save",
+    "search": "Search"
+  }
+}
